@@ -1,0 +1,77 @@
+body {
+  font-family: Verdana, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #40739e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #2f3640;
+}
+
+.item-card {
+  background-color: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dog-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.clickable {
+  cursor: pointer;
+  color: #e84118;
+  text-decoration: underline;
+}
+
+.ban-list {
+  margin-bottom: 30px;
+}
+
+.ban-item {
+  display: inline-block;
+  background-color: #dcdde1;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin: 3px;
+  cursor: pointer;
+}
+
+.history {
+  margin-top: 20px;
+}
+
+.history-item {
+  background-color: #f1f2f6;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.history-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
